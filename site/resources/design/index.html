@@ -88,6 +88,9 @@ nav a:hover{background:#ffffff1a}
 .fx .b{font-size:14px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
 .fx .b b{color:var(--blue)}
 .fx.hit{outline:3px solid var(--org)}
+.fx.flash{animation:flash 2.4s ease-out}
+@keyframes flash{0%,40%{outline:4px solid var(--org);outline-offset:4px}100%{outline:4px solid transparent;outline-offset:4px}}
+@media(prefers-reduced-motion:reduce){.fx.flash{animation:none;outline:4px solid var(--org)}}
 #none{display:none;padding:30px;text-align:center;color:var(--mute)}
 #count{font-size:14px;color:var(--mute)}
 
@@ -426,7 +429,7 @@ dialog .how p{color:#e4dcff}
 
 <section class="trends band" id="trends-sec"><div class="wrap">
 <div class="head"><div><h2>Trends right now</h2>
-<p>What keeps showing up on new sites and in award galleries, with the effects behind each look. Updated as things change.</p></div></div>
+<p>What keeps showing up on new sites and in award galleries. Tap an effect to jump to it.</p></div></div>
 <div id="trends"></div>
 </div></section>
 
@@ -640,8 +643,11 @@ document.getElementById('cols').innerHTML=RES.map(g=>`<div class="grp"><h3>${esc
 const trEl=document.getElementById('trends');
 trEl.innerHTML=TRENDS.map(t=>`<article class="trend"><span class="since">Since ${esc(t.since)}</span><h3>${esc(t.title)}</h3><p>${esc(t.what)}</p><div class="fxs">${t.effects.map(n=>`<button data-fx="${esc(n)}">${esc(n)}</button>`).join('')}</div><div class="src">${t.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`).join(' · ')}</div></article>`).join('');
 trEl.addEventListener('click',e=>{const b=e.target.closest('[data-fx]');if(!b)return;
-  cat='All';[...chips.children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.c==='All'));
-  q.value=b.dataset.fx;filter();document.getElementById('glossary').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+  const i=FX.findIndex(f=>f[1]===b.dataset.fx);if(i<0)return;
+  if(cat!=='All'||q.value){cat='All';q.value='';[...chips.children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.c==='All'));filter()}
+  const card=cards[i];card.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  card.classList.remove('flash');void card.offsetWidth;card.classList.add('flash');
+  setTimeout(()=>card.classList.remove('flash'),2600)});
 
 if(location.hash.length>1){const t=document.getElementById(location.hash.slice(1));if(t&&t.tagName!=='DIALOG')t.scrollIntoView()}
 
