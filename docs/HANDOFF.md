@@ -11,7 +11,7 @@ Public resource libraries served at **six-hq.com/resources**. First library: **D
 
 ## Hosting
 - GitHub: sixbythree/resources (public)
-- Vercel project in the sixbythree team; deploys `site/` (see vercel.json). Pushing to `main` deploys production.
+- Vercel project in the sixbythree team; deploys `site/` (see vercel.json). Pushing to `main` will deploy production once the Vercel GitHub app has access to the repo; until then deploy with `vercel deploy --prod --scope sixbythree`. Single branch: `main` is what's live.
 - six-hq.com/resources is a rewrite in the **portfolio** repo's vercel.json to this project's production URL. Paths are mirrored (this project also serves under /resources/...), so absolute links like /resources/design/data/effects.json work on both domains.
 
 ## Structure
