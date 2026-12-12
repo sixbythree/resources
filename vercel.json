@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "site",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [{ "source": "/", "destination": "/resources", "permanent": false }]
+}

@@ -1,0 +1,260 @@
+[
+ {
+  "group": "Inspiration galleries",
+  "blurb": "Browse real sites to see what’s current.",
+  "items": [
+   {
+    "name": "Godly",
+    "url": "https://godly.website/",
+    "note": "Hand-picked, motion-heavy sites"
+   },
+   {
+    "name": "Recent.design",
+    "url": "https://recent.design/?ref=godly",
+    "note": "Fresh site gallery",
+    "pick": true
+   },
+   {
+    "name": "Awwwards",
+    "url": "https://www.awwwards.com/",
+    "note": "Award-winning sites, filter by effect"
+   },
+   {
+    "name": "Land-book",
+    "url": "https://land-book.com/",
+    "note": "Landing pages by category"
+   },
+   {
+    "name": "SiteInspire",
+    "url": "https://www.siteinspire.com/",
+    "note": "Calmer, well-crafted sites"
+   },
+   {
+    "name": "Minimal Gallery",
+    "url": "https://minimal.gallery/",
+    "note": "Clean, quiet web design"
+   },
+   {
+    "name": "One Page Love",
+    "url": "https://onepagelove.com/",
+    "note": "Single-page sites"
+   },
+   {
+    "name": "Bento Grids",
+    "url": "https://bentogrids.com/",
+    "note": "Bento layout examples",
+    "pick": true
+   }
+  ]
+ },
+ {
+  "group": "Screens and product UI",
+  "blurb": "Real app flows, useful for components and patterns.",
+  "items": [
+   {
+    "name": "Mobbin",
+    "url": "https://mobbin.com/",
+    "note": "Screenshots of real apps and flows"
+   },
+   {
+    "name": "Refero",
+    "url": "https://refero.design/",
+    "note": "Searchable UI reference by pattern"
+   },
+   {
+    "name": "Component Gallery",
+    "url": "https://component.gallery/",
+    "note": "Same component across many design systems"
+   },
+   {
+    "name": "Dribbble",
+    "url": "https://dribbble.com/",
+    "note": "Concepts and shots; great for ideas, less for reality"
+   }
+  ]
+ },
+ {
+  "group": "Moodboards",
+  "blurb": "Collect what you find.",
+  "items": [
+   {
+    "name": "Cosmos",
+    "url": "https://www.cosmos.so/",
+    "note": "Visual bookmarking"
+   },
+   {
+    "name": "Savee",
+    "url": "https://savee.com/",
+    "note": "Moodboards from designers"
+   }
+  ]
+ },
+ {
+  "group": "Portfolios to learn from",
+  "blurb": "Personal sites with strong craft.",
+  "items": [
+   {
+    "name": "Made by Matt",
+    "url": "https://madebymatt.io/",
+    "note": "Portfolio",
+    "pick": true
+   },
+   {
+    "name": "El Hussary",
+    "url": "https://elhussary.vercel.app/#about",
+    "note": "Portfolio",
+    "pick": true
+   }
+  ]
+ },
+ {
+  "group": "Ready-made animated components",
+  "blurb": "Copy-paste effects, mostly React + Tailwind.",
+  "items": [
+   {
+    "name": "shadcn/ui",
+    "url": "https://ui.shadcn.com/",
+    "note": "Base components to own and restyle",
+    "pick": true
+   },
+   {
+    "name": "Magic UI",
+    "url": "https://magicui.design/",
+    "note": "Marquees, border beams, shiny text",
+    "pick": true
+   },
+   {
+    "name": "Aceternity UI",
+    "url": "https://ui.aceternity.com/",
+    "note": "Spotlights, 3D cards, scroll effects"
+   },
+   {
+    "name": "React Bits",
+    "url": "https://reactbits.dev/",
+    "note": "Animated text, backgrounds, cursors"
+   },
+   {
+    "name": "Uiverse",
+    "url": "https://uiverse.io/",
+    "note": "Free HTML/CSS buttons, loaders, cards"
+   },
+   {
+    "name": "Codrops",
+    "url": "https://tympanus.net/codrops/",
+    "note": "Original demos with tutorials; the source of many effects"
+   }
+  ]
+ },
+ {
+  "group": "Animation tools",
+  "blurb": "What the effects are built with.",
+  "items": [
+   {
+    "name": "Motion (Framer Motion)",
+    "url": "https://motion.dev/",
+    "note": "Springs, layout and scroll in React or JS"
+   },
+   {
+    "name": "GSAP",
+    "url": "https://gsap.com/",
+    "note": "ScrollTrigger, SplitText, now fully free"
+   },
+   {
+    "name": "Lenis",
+    "url": "https://lenis.darkroom.engineering/",
+    "note": "Smooth scroll used by most award sites"
+   },
+   {
+    "name": "Scroll-driven animations",
+    "url": "https://scroll-driven-animations.style/",
+    "note": "Pure-CSS scroll demos"
+   },
+   {
+    "name": "Rive",
+    "url": "https://rive.app/",
+    "note": "Interactive vector animation"
+   },
+   {
+    "name": "Spline",
+    "url": "https://spline.design/",
+    "note": "3D scenes for the web"
+   }
+  ]
+ },
+ {
+  "group": "Learn the craft",
+  "blurb": "Why things feel good.",
+  "items": [
+   {
+    "name": "Obvious University",
+    "url": "https://university.obvious.in/",
+    "note": "Product design lessons",
+    "pick": true
+   },
+   {
+    "name": "animations.dev",
+    "url": "https://animations.dev/",
+    "note": "Course on web animation feel"
+   },
+   {
+    "name": "Laws of UX",
+    "url": "https://lawsofux.com/",
+    "note": "Psychology behind UI decisions"
+   },
+   {
+    "name": "Easings.net",
+    "url": "https://easings.net/",
+    "note": "See every easing curve"
+   },
+   {
+    "name": "cubic-bezier.com",
+    "url": "https://cubic-bezier.com/",
+    "note": "Design and compare curves"
+   }
+  ]
+ },
+ {
+  "group": "Type and colour",
+  "blurb": "",
+  "items": [
+   {
+    "name": "Typescale",
+    "url": "https://typescale.com/",
+    "note": "Build a type scale from a ratio",
+    "pick": true
+   },
+   {
+    "name": "Fontshare",
+    "url": "https://www.fontshare.com/",
+    "note": "Quality free fonts"
+   },
+   {
+    "name": "Typewolf",
+    "url": "https://www.typewolf.com/",
+    "note": "Font pairings seen in the wild"
+   },
+   {
+    "name": "Realtime Colors",
+    "url": "https://www.realtimecolors.com/",
+    "note": "Test a palette on a real layout"
+   },
+   {
+    "name": "Coolors",
+    "url": "https://coolors.co/",
+    "note": "Palette generator"
+   }
+  ]
+ },
+ {
+  "group": "Work and community",
+  "blurb": "",
+  "items": [
+   {
+    "name": "Design Gigs for Good",
+    "url": "https://www.designgigsforgood.org/",
+    "note": "Design work for good causes",
+    "pick": true
+   }
+  ]
+ }
+]

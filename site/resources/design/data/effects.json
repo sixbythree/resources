@@ -1,0 +1,610 @@
+[
+ {
+  "category": "Scroll",
+  "name": "Parallax",
+  "aka": "depth scroll, multi-layer scrolling",
+  "what": "Layers move at different speeds as you scroll, faking depth.",
+  "build": "CSS transform + scroll, GSAP ScrollTrigger, Rellax",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Scroll-triggered reveal",
+  "aka": "reveal on scroll, fade in on scroll, AOS, on-enter animation",
+  "what": "Elements animate in once when they enter the viewport.",
+  "build": "IntersectionObserver, Motion whileInView, AOS",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Scroll-linked animation",
+  "aka": "scrubbing, scroll-driven animation, scroll timeline",
+  "what": "Animation progress is tied directly to scroll position and runs backwards when you scroll up.",
+  "build": "CSS animation-timeline: scroll() / view(), GSAP scrub",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Smooth scroll",
+  "aka": "inertia scroll, momentum, buttery scroll, lerp scroll",
+  "what": "The whole page eases toward the scroll position instead of jumping, giving a heavy, silky feel.",
+  "build": "Lenis, GSAP ScrollSmoother, Locomotive Scroll",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Spring scroll lag",
+  "aka": "gluey, gooey scroll, jelly, elastic follow, lag, delayed follow",
+  "what": "An element follows scroll through a spring, so it trails, overshoots and settles. See the demo at the top.",
+  "build": "Motion useSpring, GSAP ScrollSmoother data-lag, rAF lerp",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Pinning",
+  "aka": "sticky section, pinned scroll, position sticky",
+  "what": "A section stays fixed while content inside it animates, then releases.",
+  "build": "position: sticky, GSAP ScrollTrigger pin",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Stacking cards",
+  "aka": "sticky stack, card stack scroll, deck scroll",
+  "what": "Cards stick one on top of another as you scroll, older ones shrinking back.",
+  "build": "position: sticky with stepped top values + scale",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Horizontal scroll section",
+  "aka": "scroll hijack, side scroll, horizontal pin",
+  "what": "Vertical scrolling moves a pinned row sideways.",
+  "build": "GSAP ScrollTrigger pin + xPercent",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Scroll snap",
+  "aka": "snap scroll, paging, full-page scroll",
+  "what": "Scrolling settles on set points, one panel at a time.",
+  "build": "CSS scroll-snap-type, fullPage.js",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Scroll velocity skew",
+  "aka": "skew on scroll, velocity distortion",
+  "what": "Content tilts or stretches depending on how fast you scroll.",
+  "build": "Lenis velocity + transform skewY",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Scroll text reveal",
+  "aka": "word-by-word reveal, text highlight on scroll, opacity scrub",
+  "what": "A paragraph lights up word by word as you scroll through it.",
+  "build": "SplitType + GSAP scrub, CSS view() timeline",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Scroll progress bar",
+  "aka": "reading progress, progress indicator",
+  "what": "A bar fills as you move down the page.",
+  "build": "CSS animation-timeline: scroll()",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Zoom on scroll",
+  "aka": "scale on scroll, hero zoom, image expand on scroll",
+  "what": "An image grows to full screen, or the camera pushes in, as you scroll.",
+  "build": "GSAP scrub on scale or clip-path",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Image sequence scrubbing",
+  "aka": "Apple-style scroll, frame scrubbing, canvas sequence",
+  "what": "A product rotates or assembles frame by frame tied to scroll.",
+  "build": "Canvas + preloaded frames + ScrollTrigger",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Scrollytelling",
+  "aka": "scroll story, narrative scroll",
+  "what": "Story told through scroll: sticky graphic on one side, steps on the other.",
+  "build": "Scrollama, sticky + IntersectionObserver",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Hide-on-scroll header",
+  "aka": "headroom, smart nav, auto-hiding navbar",
+  "what": "Nav hides as you scroll down and returns when you scroll up.",
+  "build": "Headroom.js or a few lines of JS",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Scroll",
+  "name": "Rubber-banding",
+  "aka": "elastic overscroll, bounce at edge, overscroll",
+  "what": "Pulling past the end stretches with resistance and springs back.",
+  "build": "Native iOS, Motion drag constraints with elastic",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Easing",
+  "aka": "timing function, ease in out, bezier",
+  "what": "The acceleration curve of any animation. The biggest lever on how motion feels.",
+  "build": "cubic-bezier(), easings.net, GSAP eases",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Spring animation",
+  "aka": "physics animation, bouncy, natural motion",
+  "what": "Motion defined by stiffness and damping rather than duration, so it can be interrupted smoothly.",
+  "build": "Motion, React Spring, CSS linear() spring",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Squash and stretch",
+  "aka": "jelly, wobble, gluey, stretchy",
+  "what": "Objects deform along their direction of travel, then recover. Classic animation principle.",
+  "build": "scaleX/scaleY from velocity",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Stagger",
+  "aka": "cascade, sequential delay, domino",
+  "what": "A group animates one after another with a small offset.",
+  "build": "GSAP stagger, Motion staggerChildren",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Layout animation",
+  "aka": "FLIP, magic move, auto-animate",
+  "what": "Elements glide to their new place when a layout changes instead of jumping.",
+  "build": "Motion layout prop, AutoAnimate, FLIP technique",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Shared element transition",
+  "aka": "morph transition, hero transition, magic move",
+  "what": "A thumbnail grows into its detail view, keeping identity across screens.",
+  "build": "View Transitions API, Motion layoutId",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Gooey effect",
+  "aka": "metaball, blob, liquid merge, goo",
+  "what": "Shapes melt together when close, like drops of liquid.",
+  "build": "SVG feGaussianBlur + feColorMatrix filter",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Shape morphing",
+  "aka": "SVG morph, path morph, blob morph",
+  "what": "One shape smoothly becomes another.",
+  "build": "GSAP MorphSVG, Flubber, CSS clip-path transitions",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Path drawing",
+  "aka": "line drawing, stroke animation, self-drawing SVG",
+  "what": "A line or logo draws itself.",
+  "build": "stroke-dasharray + stroke-dashoffset",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Marquee",
+  "aka": "ticker, infinite scroll text, logo wall",
+  "what": "A strip of text or logos loops endlessly; often speeds up with scroll.",
+  "build": "CSS keyframes, Magic UI Marquee",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Micro-interaction",
+  "aka": "feedback animation, button state",
+  "what": "Small response to an action: a like that pops, a toggle that snaps.",
+  "build": "CSS transitions, Lottie, Rive",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Skeleton loader",
+  "aka": "shimmer, placeholder loading, ghost UI",
+  "what": "Grey shapes of the layout pulse while content loads.",
+  "build": "CSS gradient animation, shadcn Skeleton",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Motion",
+  "name": "Lottie / Rive animation",
+  "aka": "vector animation, After Effects export, interactive animation",
+  "what": "Designer-made animations played in code at tiny file sizes. Rive adds interactivity.",
+  "build": "LottieFiles, Rive",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "Custom cursor",
+  "aka": "cursor follower, blob cursor, cursor dot",
+  "what": "The cursor is replaced by a shape that trails the mouse with easing.",
+  "build": "rAF lerp on mouse position",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "Magnetic button",
+  "aka": "magnet hover, sticky cursor",
+  "what": "A button leans toward the cursor as it approaches, then snaps back.",
+  "build": "Mouse offset + spring transform",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "Hover image reveal",
+  "aka": "image follows cursor, link preview hover",
+  "what": "Hovering a text link shows an image that floats with the cursor.",
+  "build": "Codrops demos, GSAP quickTo",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "Spotlight hover",
+  "aka": "flashlight, glow follows mouse, radial hover",
+  "what": "A soft light or border glow tracks the cursor across a card.",
+  "build": "radial-gradient at CSS vars set from mouse",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "3D tilt",
+  "aka": "perspective tilt, parallax card, hover tilt",
+  "what": "A card rotates in 3D toward the cursor, often with a glare.",
+  "build": "Vanilla-tilt, CSS perspective + rotateX/Y",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "Cursor trail",
+  "aka": "mouse trail, image trail",
+  "what": "Images or particles spawn behind the moving cursor.",
+  "build": "Codrops image trail, canvas",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "Distortion hover",
+  "aka": "WebGL hover, liquid image, displacement",
+  "what": "An image ripples or warps under the cursor.",
+  "build": "Three.js / OGL shaders, Curtains.js",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "Ripple",
+  "aka": "material ripple, click wave",
+  "what": "A circle spreads from where you clicked.",
+  "build": "CSS keyframes on a span at click point",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Cursor & hover",
+  "name": "Blend-mode cursor",
+  "aka": "difference cursor, invert cursor",
+  "what": "A cursor that inverts the colours beneath it.",
+  "build": "mix-blend-mode: difference",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Type",
+  "name": "Kinetic typography",
+  "aka": "moving type, animated text",
+  "what": "Type that moves, splits, scales or reacts as the main visual.",
+  "build": "SplitType + GSAP, Motion",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Type",
+  "name": "Split text animation",
+  "aka": "letter by letter, char stagger, text reveal",
+  "what": "Each letter or word animates in on a stagger, often sliding up from a mask.",
+  "build": "SplitType, GSAP SplitText",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Type",
+  "name": "Text scramble",
+  "aka": "decode, glitch text, hacker text, shuffle",
+  "what": "Letters cycle through random characters before landing.",
+  "build": "Small JS loop, GSAP ScrambleText",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Type",
+  "name": "Variable font animation",
+  "aka": "weight morph, font axis animation",
+  "what": "Weight, width or slant animates smoothly because the font has axes.",
+  "build": "font-variation-settings",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Type",
+  "name": "Gradient / shiny text",
+  "aka": "shimmer text, text sheen",
+  "what": "A highlight sweeps across text.",
+  "build": "background-clip: text + animated gradient",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Type",
+  "name": "Text mask",
+  "aka": "image in text, video in text, knockout text",
+  "what": "Photo or video shows through the letterforms.",
+  "build": "background-clip: text, SVG mask",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Type",
+  "name": "Type scale",
+  "aka": "modular scale, font size ratio",
+  "what": "A set of sizes built from one ratio so headings feel related.",
+  "build": "typescale.com, Utopia fluid type",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Glassmorphism",
+  "aka": "frosted glass, blur card, backdrop blur",
+  "what": "Translucent panels that blur what is behind them.",
+  "build": "backdrop-filter: blur()",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Liquid glass",
+  "aka": "refraction, glass lens, Apple liquid glass",
+  "what": "Glass that bends and magnifies what is behind it at its edges.",
+  "build": "SVG displacement filters, WebGL",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Neumorphism",
+  "aka": "soft UI, embossed",
+  "what": "Elements look pushed out of or into the same-coloured surface.",
+  "build": "Paired light and dark box-shadows",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Claymorphism",
+  "aka": "clay UI, puffy 3D",
+  "what": "Soft, inflated, toy-like shapes with inner shadows.",
+  "build": "Inset + outer shadows, Spline",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Grain / noise texture",
+  "aka": "film grain, noise overlay",
+  "what": "A fine noise layer that makes flat colour feel printed.",
+  "build": "SVG feTurbulence overlay",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Mesh gradient",
+  "aka": "aurora, blob gradient, fluid gradient",
+  "what": "Soft, multi-point colour fields, sometimes slowly drifting.",
+  "build": "Layered radial-gradients, Stripe-style WebGL gradient",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Animated border",
+  "aka": "border beam, gradient border, glowing border",
+  "what": "A light travels around a card or button edge.",
+  "build": "conic-gradient + @property angle, Magic UI Border Beam",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Dot / grid background",
+  "aka": "dot pattern, graph paper, retro grid",
+  "what": "Subtle repeating dots or lines behind content.",
+  "build": "radial-gradient background-size",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Dithering / halftone",
+  "aka": "pixel dither, print dots, bitmap",
+  "what": "Images reduced to dots or pixel patterns for a printed or retro look.",
+  "build": "Canvas or shader, CSS filters",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Duotone",
+  "aka": "two-tone image, gradient map",
+  "what": "A photo mapped to two brand colours.",
+  "build": "mix-blend-mode, SVG feComponentTransfer",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Surface",
+  "name": "Clip-path reveal",
+  "aka": "wipe, curtain reveal, mask reveal",
+  "what": "Content uncovered by a moving shape.",
+  "build": "clip-path transitions",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Layout",
+  "name": "Bento grid",
+  "aka": "bento box, tile grid, feature grid",
+  "what": "Mixed-size tiles in a tight grid, each telling one feature.",
+  "build": "CSS grid spans, bentogrids.com",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Layout",
+  "name": "Masonry",
+  "aka": "Pinterest grid, waterfall",
+  "what": "Columns of uneven-height items packed with no gaps.",
+  "build": "CSS columns, Masonry.js",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Layout",
+  "name": "Split screen",
+  "aka": "50/50 layout, sticky split",
+  "what": "Two halves, often one sticky and one scrolling.",
+  "build": "Grid + position: sticky",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Layout",
+  "name": "Full-bleed",
+  "aka": "edge to edge, breakout",
+  "what": "Colour or images run to the screen edges while text stays narrow.",
+  "build": "Grid with named full-width tracks",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Layout",
+  "name": "Infinite canvas",
+  "aka": "pan and zoom, draggable grid",
+  "what": "A plane of items you drag around freely.",
+  "build": "Pointer events + transform, Three.js",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Components",
+  "name": "Modal",
+  "aka": "dialog, lightbox, overlay",
+  "what": "A box over the page that holds focus until closed.",
+  "build": "dialog element, shadcn Dialog",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Components",
+  "name": "Bottom sheet",
+  "aka": "drawer, swipe up panel, sheet",
+  "what": "A panel that slides up from the bottom and can be dragged to snap points. Pairs well with springs.",
+  "build": "Vaul, shadcn Drawer",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Components",
+  "name": "Popover",
+  "aka": "tooltip, dropdown, flyout",
+  "what": "A small panel anchored to a trigger.",
+  "build": "Popover API, Floating UI, Radix",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Components",
+  "name": "Toast",
+  "aka": "snackbar, notification",
+  "what": "A short message that appears and leaves on its own.",
+  "build": "Sonner",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Components",
+  "name": "Command palette",
+  "aka": "cmd K, quick search, spotlight search",
+  "what": "Keyboard-first search for every action.",
+  "build": "cmdk, shadcn Command",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Components",
+  "name": "Carousel",
+  "aka": "slider, swiper, gallery",
+  "what": "Items scrolled sideways one at a time.",
+  "build": "Embla, Swiper, CSS scroll-snap",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Components",
+  "name": "Accordion",
+  "aka": "collapse, expandable, FAQ",
+  "what": "Sections that open and close.",
+  "build": "details/summary, Radix",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Components",
+  "name": "Dynamic island",
+  "aka": "morphing pill, expanding toast",
+  "what": "A small pill that morphs into a larger panel.",
+  "build": "Motion layout animations",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Page",
+  "name": "Page transition",
+  "aka": "route transition, barba",
+  "what": "The screen animates between pages instead of cutting.",
+  "build": "View Transitions API, Barba.js, Motion AnimatePresence",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Page",
+  "name": "Preloader",
+  "aka": "intro animation, loading screen, counter loader",
+  "what": "A branded animation or counting number before the site appears.",
+  "build": "GSAP timeline",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Page",
+  "name": "Curtain wipe",
+  "aka": "panel wipe, overlay transition",
+  "what": "A coloured panel sweeps across to cover and reveal the next view.",
+  "build": "GSAP, clip-path",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Style",
+  "name": "Brutalism",
+  "aka": "neo-brutalism, raw web",
+  "what": "Hard borders, flat colour, offset shadows, deliberately blunt.",
+  "build": "Plain CSS",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Style",
+  "name": "Swiss / grid style",
+  "aka": "international typographic style",
+  "what": "Strict grid, big sans type, lots of space, asymmetric layouts.",
+  "build": "CSS grid",
+  "added": "2026-12-11"
+ },
+ {
+  "category": "Style",
+  "name": "Y2K / retro-futurism",
+  "aka": "chrome, early web",
+  "what": "Chrome type, pixels, bubbly shapes from late-90s and early-2000s screens.",
+  "build": "Mostly imagery and type",
+  "added": "2026-12-11"
+ }
+]

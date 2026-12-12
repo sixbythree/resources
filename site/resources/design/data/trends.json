@@ -1,0 +1,50 @@
+[
+ {
+  "title": "Liquid glass",
+  "since": "2025",
+  "what": "Translucent panels that bend and magnify what sits behind them at their edges. Apple made it the look of its 2025 operating systems, and web UI kits followed.",
+  "effects": ["Liquid glass", "Glassmorphism"],
+  "links": [{"name": "Apple HIG: Materials", "url": "https://developer.apple.com/design/human-interface-guidelines/materials"}],
+  "added": "2026-12-11"
+ },
+ {
+  "title": "Scroll animation in plain CSS",
+  "since": "2023",
+  "what": "Scroll-linked effects no longer need a JavaScript library: animation-timeline ties any CSS animation to scroll position, now supported across the major browsers.",
+  "effects": ["Scroll-linked animation", "Scroll progress bar", "Scroll text reveal"],
+  "links": [{"name": "Scroll-driven animations demos", "url": "https://scroll-driven-animations.style/"}],
+  "added": "2026-12-11"
+ },
+ {
+  "title": "View transitions between pages",
+  "since": "2024",
+  "what": "Elements morph from one page to the next, app-style, on ordinary multi-page sites, using the browser's View Transitions API.",
+  "effects": ["Page transition", "Shared element transition"],
+  "links": [{"name": "Chrome docs: View Transitions", "url": "https://developer.chrome.com/docs/web-platform/view-transitions"}],
+  "added": "2026-12-11"
+ },
+ {
+  "title": "Bento grids",
+  "since": "2023",
+  "what": "Feature pages laid out as tight grids of mixed-size tiles, each tile carrying one idea, often with a small animation inside.",
+  "effects": ["Bento grid"],
+  "links": [{"name": "Bento Grids gallery", "url": "https://bentogrids.com/"}],
+  "added": "2026-12-11"
+ },
+ {
+  "title": "Heavy, smooth-scrolling portfolio sites",
+  "since": "2022",
+  "what": "Studio and portfolio sites built on smooth scroll, pinned sections and split-text reveals, the house style of most award galleries.",
+  "effects": ["Smooth scroll", "Pinning", "Split text animation"],
+  "links": [{"name": "Godly", "url": "https://godly.website/"}, {"name": "Lenis", "url": "https://lenis.darkroom.engineering/"}],
+  "added": "2026-12-11"
+ },
+ {
+  "title": "Grain, dither and print texture",
+  "since": "2023",
+  "what": "Noise, dithering and halftone dots that make flat digital colour feel printed and tactile.",
+  "effects": ["Grain / noise texture", "Dithering / halftone"],
+  "links": [{"name": "Codrops", "url": "https://tympanus.net/codrops/"}],
+  "added": "2026-12-11"
+ }
+]
