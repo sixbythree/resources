@@ -1,6 +1,6 @@
 # Session Handoff — Six HQ Resources
 
-**Status (2026-12-12):** v1.1.1, live at https://www.six-hq.com/resources/design (landing: /resources).
+**Status (2026-12-14):** v1.1.2 (search/category filter fix), live at https://www.six-hq.com/resources/design (landing: /resources).
 
 **What it is:** a living library of 76 web design/motion effects (name, other names, live preview, how to build), current trends, and inspiration & tools. Content lives in JSON under `site/resources/design/data/`.
 

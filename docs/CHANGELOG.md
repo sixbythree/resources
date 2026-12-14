@@ -2,6 +2,10 @@
 
 All notable changes to Six HQ Resources. Versions follow semver; see the VERSION file.
 
+## [1.1.2] — 2026-12-14
+### Fixed
+- Search and category filters now hide non-matching effect cards (the cards' `display:flex` was overriding the `hidden` attribute, so only the count changed)
+
 ## [1.1.1] — 2026-12-12
 ### Fixed
 - Trend effect buttons now scroll to that effect's card and highlight it, instead of filtering the grid and jumping near the top of the page
